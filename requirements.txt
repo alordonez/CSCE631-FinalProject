@@ -1,0 +1,6 @@
+# Solver and analysis
+scipy>=1.11
+numpy>=1.24
+
+# Live data collection only (not needed to re-run the analysis on stored records)
+openai>=1.0
